@@ -1,0 +1,31 @@
+
+-- Total Records
+SELECT COUNT(*) FROM sales;
+
+-- Total Sales
+SELECT SUM(sales) FROM sales;
+
+-- Average Sales
+SELECT AVG(sales) FROM sales;
+
+-- Max Sale
+SELECT MAX(sales) FROM sales;
+
+-- Min Sale
+SELECT MIN(sales) FROM sales;
+
+-- Category-wise Sales
+SELECT category, SUM(sales)
+FROM sales
+GROUP BY category;
+
+-- Region-wise Sales
+SELECT region, SUM(sales)
+FROM sales
+GROUP BY region;
+-- Top 10 Customer_name sales 
+Select customer_name,sum(sales)
+from sales
+group by customer_name 
+order by customer_name limit 10;
+ 
